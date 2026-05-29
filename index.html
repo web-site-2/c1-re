@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aurum | Fine Dining Experience</title>
+  <meta name="description" content="Aurum is an award-winning luxury fine dining restaurant offering exquisite cuisine, curated wines, and unforgettable experiences in the heart of the city." />
+  <meta property="og:title" content="Aurum | Fine Dining Experience" />
+  <meta property="og:description" content="Award-winning fine dining. Exceptional cuisine. Unforgettable moments." />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1200" />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo" aria-label="Aurum Home">
+        <span class="logo-icon"><i class="fas fa-crown"></i></span>
+        <span class="logo-text">AURUM</span>
+      </a>
+      <ul class="nav-links" id="navLinks" role="list">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#menu" class="nav-link">Menu</a></li>
+        <li><a href="#chefs" class="nav-link">Chefs</a></li>
+        <li><a href="#gallery" class="nav-link">Gallery</a></li>
+        <li><a href="#reviews" class="nav-link">Reviews</a></li>
+        <li><a href="#reservation" class="nav-link reserve-btn">Reserve a Table</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home" aria-label="Hero section">
+    <div class="hero-bg">
+      <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1920&q=80" alt="Luxury restaurant interior" class="hero-img" loading="eager" />
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content reveal">
+      <p class="hero-tagline"><span class="gold-line"></span> Est. 2009 · Award Winning <span class="gold-line"></span></p>
+      <h1 class="hero-title">Where Every Dish<br /><em>Tells a Story</em></h1>
+      <p class="hero-subtitle">Experience the art of fine dining with hand-crafted menus, curated wines, and an atmosphere that transports you beyond the ordinary.</p>
+      <div class="hero-buttons">
+        <a href="#menu" class="btn btn-gold">Explore Menu</a>
+        <a href="#reservation" class="btn btn-outline">Reserve a Table</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num" data-target="15">0</span><span>+</span><p>Years of Excellence</p></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num" data-target="48">0</span><span></span><p>Award Distinctions</p></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num" data-target="120">0</span><span>+</span><p>Menu Creations</p></div>
+      </div>
+    </div>
+    <a href="#menu" class="scroll-indicator" aria-label="Scroll down">
+      <span></span>
+    </a>
+  </section>
+
+  <!-- MENU -->
+  <section class="menu-section section" id="menu" aria-label="Menu">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">Culinary Artistry</p>
+        <h2 class="section-title">Our Signature Menu</h2>
+        <p class="section-sub">Each dish is a masterpiece, crafted with the finest seasonal ingredients sourced from local artisan producers.</p>
+      </div>
+      <div class="menu-tabs reveal" role="tablist" aria-label="Menu categories">
+        <button class="tab-btn active" data-tab="starters" role="tab" aria-selected="true">Starters</button>
+        <button class="tab-btn" data-tab="mains" role="tab" aria-selected="false">Main Course</button>
+        <button class="tab-btn" data-tab="desserts" role="tab" aria-selected="false">Desserts</button>
+        <button class="tab-btn" data-tab="drinks" role="tab" aria-selected="false">Drinks</button>
+      </div>
+      <div class="menu-content">
+        <!-- STARTERS -->
+        <div class="tab-panel active" id="starters" role="tabpanel">
+          <div class="menu-grid">
+            <div class="menu-card reveal">
+              <div class="menu-card-img">
+                <img src="https://images.unsplash.com/photo-1541014741259-de529411b96a?w=600&q=80" alt="Truffle Carpaccio" loading="lazy" />
+                <span class="menu-badge">Chef's Pick</span>
+              </div>
+              <div class="menu-card-body">
+                <div class="menu-card-top">
+                  <h3>Black Truffle Carpaccio</h3>
+                  <span class="price">$28</span>
+                </div>
+                <p>Paper-thin wagyu beef, shaved Périgord truffle, micro-greens, aged parmesan and truffle oil.</p>
+                <div class="menu-tags"><span>Gluten Free</span><span>Signature</span></div>
+              </div>
+            </div>
+            <div class="menu-card reveal">
+              <div class="menu-card-img">
+                <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=600&q=80" alt="Lobster Bisque" loading="lazy" />
+              </div>
+              <div class="menu-card-body">
+                <div class="menu-card-top">
+                  <h3>Saffron Lobster Bisque</h3>
+                  <span class="price">$22</span>
+                </div>
+                <p>Velvety cream bisque, fresh Atlantic lobster, saffron, cognac foam and chive oil.</p>
+                <div class="menu-tags"><span>Seafood</span></div>
+              </div>
+            </div>
+            <div class="menu-card reveal">
+              <div class="menu-card-img">
+                <img src="https://images.unsplash.com/photo-1572695157366-5e585ab2b69f?w=600&q=80" alt="Burrata" loading="lazy" />
+              </div>
+              <div class="menu-card-body">
+                <div class="menu-card-top">
+                  <h3>Heritage Burrata</h3>
+                  <span class="price">$19</span>
+                </div>
+                <p>Hand-crafted burrata, heirloom tomatoes, aged balsamic, fresh basil and Sicilian olive oil.</p>
+                <div class="menu-tags"><span>Vegetarian</span></div>
+              </div>
+            </div>
+            <div class="menu-card reveal">
+              <div class="menu-card-img">
+                <img src="https://images.unsplash.com/photo-1519984388953-d2406bc725e1?w=600&q=80" alt="Oysters" loading="lazy" />
+              </div>
+              <div class="menu-card-body">
+                <div class="menu-card-top">
+                  <h3>Gillardeau Oysters</h3>
+                  <span class="price">$32</span>
+                </div>
+                <p>Six premium French oysters, champagne mignonette, lemon pearls and Oscietra caviar.</p>
+                <div class="menu-tags"><span>Seafood</span><span>Luxury</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- MAINS -->
+        <div class="tab-panel" id="mains" role="tabpanel">
+          <div class="menu-grid">
+            <div class="menu-card reveal">
+              <div class="menu-card-img">
+                <img src="https://images.unsplash.com/photo-1558030006-450675393462?w=600&q=80" alt="Wagyu Beef" loading="lazy" />
+                <span class="menu-badge">Best Seller</span>
+              </div>
+              <div class="menu-card-body">
+                <div class="menu-card-top">
+                  <h3>A5 Wagyu Tenderloin</h3>
+                  <span class="price">$95</span>
+                </div>
+                <p>Japanese A5 wagyu, truffle jus, roasted bone marrow, pomme purée and seasonal vegetables.</p>
+                <div class="menu-tags"><span>Signature</span><span>Gluten Free</span></div>
+              </div>
+            </div>
+            <div class="menu-card reveal">
+              <div class="menu-card-img">
+                <img src="https://images.unsplash.com/photo-1626645738196-c2a7c87a8f58?w=600&q=80" alt="Sea Bass" loading="lazy" />
+              </div>
+              <div class="menu-card-body">
+                <div class="menu-card-top">
+                  <h3>Pan-Seared Chilean Sea Bass</h3>
+                  <span class="price">$68</span>
+                </div>
+                <p>Miso-glazed sea bass, bok choy, yuzu beurre blanc, pickled ginger and crispy shallots.</p>
+                <div class="menu-tags"><span>Seafood</span></div>
+              </div>
+            </div>
+            <div class="menu-card reveal">
+              <div class="menu-card-img">
+                <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=600&q=80" alt="Duck Confit" loading="lazy" />
+              </div>
+              <div class="menu-card-body">
+                <div class="menu-card-top">
+                  <h3>Duck Confit Royale</h3>
+                  <span class="price">$54</span>
+                </div>
+                <p>48-hour confit duck leg, cherry gastrique, roasted figs, dauphinoise potato and duck jus.</p>
+                <div class="menu-tags"><span>Chef's Pick</span></div>
+              </div>
+            </div>
+            <div class="menu-card reveal">
+              <div class="menu-card-img">
+                <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=600&q=80" alt="Risotto" loading="lazy" />
+              </div>
+              <div class="menu-card-body">
+                <div class="menu-card-top">
+                  <h3>Black Truffle Risotto</h3>
+                  <span class="price">$42</span>
+                </div>
+                <p>Carnaroli rice, fresh black truffle, aged parmigiano reggiano, butter and fresh herbs.</p>
+                <div class="menu-tags"><span>Vegetarian</span><span>Signature</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- DESSERTS -->
+        <div class="tab-panel" id="desserts" role="tabpanel">
+          <div class="menu-grid">
+            <div class="menu-card reveal">
+              <div class="menu-card-img">
+                <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=600&q=80" alt="Chocolate Fondant" loading="lazy" />
+                <span class="menu-badge">Iconic</span>
+              </div>
+              <div class="menu-card-body">
+                <div class="menu-card-top">
+                  <h3>Valrhona Chocolate Fondant</h3>
+                  <span class="price">$18</span>
+                </div>
+                <p>72% dark chocolate fondant, salted caramel core, vanilla Chantilly and gold leaf.</p>
+                <div class="menu-tags"><span>Signature</span></div>
+              </div>
+            </div>
+            <div class="menu-card reveal">
+              <div class="menu-card-img">
+                <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=600&q=80" alt="Crème Brûlée" loading="lazy" />
+              </div>
+              <div class="menu-card-body">
+                <div class="menu-card-top">
+                  <h3>Grand Marnier Crème Brûlée</h3>
+                  <span class="price">$16</span>
+                </div>
+                <p>Classic vanilla bean custard, caramelized sugar crust, Grand Marnier flambée and seasonal berries.</p>
+                <div class="menu-tags"><span>Classic</span></div>
+              </div>
+            </div>
+            <div class="menu-card reveal">
+              <div class="menu-card-img">
+                <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=600&q=80" alt="Macarons" loading="lazy" />
+              </div>
+              <div class="menu-card-body">
+                <div class="menu-card-top">
+                  <h3>Laduree Macaron Tower</h3>
+                  <span class="price">$22</span>
+                </div>
+                <p>Six artisan French macarons, rose, pistachio, salted caramel, champagne and raspberry.</p>
+                <div class="menu-tags"><span>Gluten Free</span></div>
+              </div>
+            </div>
+            <div class="menu-card reveal">
+              <div class="menu-card-img">
+                <img src="https://images.unsplash.com/photo-1470124182917-cc6e71b22ecc?w=600&q=80" alt="Tart" loading="lazy" />
+              </div>
+              <div class="menu-card-body">
+                <div class="menu-card-top">
+                  <h3>Lemon & Bergamot Tart</h3>
+                  <span class="price">$15</span>
+                </div>
+                <p>Buttery pastry shell, lemon curd, bergamot cream, torched Italian meringue and citrus zest.</p>
+                <div class="menu-tags"><span>Seasonal</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- DRINKS -->
+        <div class="tab-panel" id="drinks" role="tabpanel">
+          <div class="menu-grid">
+            <div class="menu-card reveal">
+              <div class="menu-card-img">
+                <img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?w=600&q=80" alt="Cocktail" loading="lazy" />
+                <span class="menu-badge">Signature</span>
+              </div>
+              <div class="menu-card-body">
+                <div class="menu-card-top">
+                  <h3>Golden Hour</h3>
+                  <span class="price">$22</span>
+                </div>
+                <p>Hennessy VSOP, saffron-infused honey, lemon, egg white and edible 24K gold flakes.</p>
+                <div class="menu-tags"><span>Cocktail</span></div>
+              </div>
+            </div>
+            <div class="menu-card reveal">
+              <div class="menu-card-img">
+                <img src="https://images.unsplash.com/photo-1510626176961-4b57d4fbad03?w=600&q=80" alt="Wine" loading="lazy" />
+              </div>
+              <div class="menu-card-body">
+                <div class="menu-card-top">
+                  <h3>Dom Pérignon 2013</h3>
+                  <span class="price">$380</span>
+                </div>
+                <p>Prestige Champagne, Blanc de Blancs. Notes of citrus, brioche and hazelnut with exceptional minerality.</p>
+                <div class="menu-tags"><span>Champagne</span><span>Luxury</span></div>
+              </div>
+            </div>
+            <div class="menu-card reveal">
+              <div class="menu-card-img">
+                <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=600&q=80" alt="Whiskey" loading="lazy" />
+              </div>
+              <div class="menu-card-body">
+                <div class="menu-card-top">
+                  <h3>Macallan 18-Year Old</h3>
+                  <span class="price">$48</span>
+                </div>
+                <p>Single malt scotch whisky, Sherry oak casks. Rich dried fruits, chocolate and warming spices.</p>
+                <div class="menu-tags"><span>Spirits</span></div>
+              </div>
+            </div>
+            <div class="menu-card reveal">
+              <div class="menu-card-img">
+                <img src="https://images.unsplash.com/photo-1563227812-0ea4c22e6cc8?w=600&q=80" alt="Mocktail" loading="lazy" />
+              </div>
+              <div class="menu-card-body">
+                <div class="menu-card-top">
+                  <h3>Garden Elixir</h3>
+                  <span class="price">$14</span>
+                </div>
+                <p>Cucumber, elderflower, mint, lime, and premium sparkling water. Refreshingly elegant.</p>
+                <div class="menu-tags"><span>Non-Alcoholic</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHEFS -->
+  <section class="chefs-section section" id="chefs" aria-label="Our chefs">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">The Artisans</p>
+        <h2 class="section-title">Meet Our Chefs</h2>
+        <p class="section-sub">Our award-winning culinary team brings decades of Michelin-starred experience from kitchens around the world.</p>
+      </div>
+      <div class="chefs-grid">
+        <div class="chef-card reveal">
+          <div class="chef-img-wrap">
+            <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?w=500&q=80" alt="Chef Antoine Dubois" loading="lazy" />
+            <div class="chef-social">
+              <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+              <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            </div>
+          </div>
+          <div class="chef-info">
+            <h3>Antoine Dubois</h3>
+            <p class="chef-title">Executive Chef & Founder</p>
+            <p class="chef-bio">With 3 Michelin stars across his career, Chef Antoine brings French classical technique to contemporary fine dining. Trained at Le Cordon Bleu, Paris.</p>
+            <div class="chef-awards"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> Michelin Stars</div>
+          </div>
+        </div>
+        <div class="chef-card reveal">
+          <div class="chef-img-wrap">
+            <img src="https://images.unsplash.com/photo-1607631568010-a87245c0daf8?w=500&q=80" alt="Chef Sofia Martinelli" loading="lazy" />
+            <div class="chef-social">
+              <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+              <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            </div>
+          </div>
+          <div class="chef-info">
+            <h3>Sofia Martinelli</h3>
+            <p class="chef-title">Head Pastry Chef</p>
+            <p class="chef-bio">Italian-born Sofia is a world-champion pastry artist who transforms desserts into edible art. Her creations have graced the pages of Condé Nast Traveller.</p>
+            <div class="chef-awards"><i class="fas fa-trophy"></i> World Pastry Champion</div>
+          </div>
+        </div>
+        <div class="chef-card reveal">
+          <div class="chef-img-wrap">
+            <img src="https://images.unsplash.com/photo-1583394293214-0fc52ea4e3c4?w=500&q=80" alt="Chef Marcus Chen" loading="lazy" />
+            <div class="chef-social">
+              <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+              <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            </div>
+          </div>
+          <div class="chef-info">
+            <h3>Marcus Chen</h3>
+            <p class="chef-title">Sous Chef</p>
+            <p class="chef-bio">Marcus blends Asian precision with European tradition, having trained under legendary chef Nobu Matsuhisa in Tokyo and New York.</p>
+            <div class="chef-awards"><i class="fas fa-award"></i> James Beard Nominee</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="gallery-section section" id="gallery" aria-label="Gallery">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">Visual Journey</p>
+        <h2 class="section-title">A Feast for the Eyes</h2>
+      </div>
+    </div>
+    <div class="gallery-grid reveal">
+      <div class="gallery-item tall"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&q=80" alt="Restaurant interior" loading="lazy" /><div class="gallery-overlay"><i class="fas fa-expand"></i></div></div>
+      <div class="gallery-item"><img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?w=600&q=80" alt="Cocktail" loading="lazy" /><div class="gallery-overlay"><i class="fas fa-expand"></i></div></div>
+      <div class="gallery-item"><img src="https://images.unsplash.com/photo-1558030006-450675393462?w=600&q=80" alt="Wagyu" loading="lazy" /><div class="gallery-overlay"><i class="fas fa-expand"></i></div></div>
+      <div class="gallery-item wide"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=900&q=80" alt="Dining room" loading="lazy" /><div class="gallery-overlay"><i class="fas fa-expand"></i></div></div>
+      <div class="gallery-item"><img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=600&q=80" alt="Dessert" loading="lazy" /><div class="gallery-overlay"><i class="fas fa-expand"></i></div></div>
+      <div class="gallery-item"><img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=600&q=80" alt="Dish" loading="lazy" /><div class="gallery-overlay"><i class="fas fa-expand"></i></div></div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="reviews-section section" id="reviews" aria-label="Reviews">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">Guest Voices</p>
+        <h2 class="section-title">What Our Guests Say</h2>
+      </div>
+      <div class="reviews-slider reveal" role="region" aria-label="Testimonials slider">
+        <div class="reviews-track" id="reviewsTrack">
+          <div class="review-card">
+            <div class="review-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            <p class="review-text">"An extraordinary culinary journey. Every bite was a revelation — flavours so perfectly balanced, I still dream about the wagyu carpaccio. Aurum is simply peerless."</p>
+            <div class="reviewer">
+              <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&q=80" alt="Reviewer" loading="lazy" />
+              <div><strong>Alexandra Whitmore</strong><span>Food Critic, The Times</span></div>
+            </div>
+          </div>
+          <div class="review-card">
+            <div class="review-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            <p class="review-text">"We celebrated our anniversary here and it was absolutely magical. The service is impeccable, the ambiance intoxicating, and the food — pure poetry on a plate."</p>
+            <div class="reviewer">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80" alt="Reviewer" loading="lazy" />
+              <div><strong>James & Claire Forsyth</strong><span>Loyal Guests</span></div>
+            </div>
+          </div>
+          <div class="review-card">
+            <div class="review-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            <p class="review-text">"The tasting menu is an education in flavour and creativity. Chef Antoine's mastery is evident in every course. This is the finest dining experience in the city, without question."</p>
+            <div class="reviewer">
+              <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&q=80" alt="Reviewer" loading="lazy" />
+              <div><strong>Camille Rousseau</strong><span>Michelin Guide Inspector</span></div>
+            </div>
+          </div>
+          <div class="review-card">
+            <div class="review-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            <p class="review-text">"I've dined in Paris, Tokyo, and New York — Aurum stands proudly among the world's elite. The lobster bisque alone is worth the trip. Perfection on every level."</p>
+            <div class="reviewer">
+              <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&q=80" alt="Reviewer" loading="lazy" />
+              <div><strong>Étienne Beaumont</strong><span>Gourmet Traveler</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="slider-controls">
+          <button class="slider-btn" id="prevReview" aria-label="Previous review"><i class="fas fa-chevron-left"></i></button>
+          <div class="slider-dots" id="sliderDots"></div>
+          <button class="slider-btn" id="nextReview" aria-label="Next review"><i class="fas fa-chevron-right"></i></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESERVATION -->
+  <section class="reservation-section section" id="reservation" aria-label="Make a reservation">
+    <div class="container">
+      <div class="reservation-wrapper reveal">
+        <div class="reservation-info">
+          <p class="section-tag">Book Your Table</p>
+          <h2>Reserve Your<br /><em>Perfect Evening</em></h2>
+          <p>Join us for an unforgettable dining experience. Our team is ready to make your occasion truly special.</p>
+          <div class="contact-details">
+            <div class="contact-item"><i class="fas fa-phone"></i><span>+1 (555) 920-4400</span></div>
+            <div class="contact-item"><i class="fas fa-envelope"></i><span>reservations@aurum-dining.com</span></div>
+            <div class="contact-item"><i class="fas fa-map-marker-alt"></i><span>45 Golden Gate Ave, San Francisco, CA</span></div>
+            <div class="contact-item"><i class="fas fa-clock"></i><span>Tue–Sun: 6:00 PM – 11:30 PM</span></div>
+          </div>
+        </div>
+        <form class="reservation-form" id="reservationForm" novalidate aria-label="Reservation form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fname">First Name</label>
+              <input type="text" id="fname" name="fname" placeholder="Your first name" required aria-required="true" />
+            </div>
+            <div class="form-group">
+              <label for="lname">Last Name</label>
+              <input type="text" id="lname" name="lname" placeholder="Your last name" required aria-required="true" />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="your@email.com" required aria-required="true" />
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="+1 (555) 000-0000" />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="date">Date</label>
+              <input type="date" id="date" name="date" required aria-required="true" />
+            </div>
+            <div class="form-group">
+              <label for="time">Time</label>
+              <select id="time" name="time" required aria-required="true">
+                <option value="">Select time</option>
+                <option>6:00 PM</option><option>6:30 PM</option><option>7:00 PM</option>
+                <option>7:30 PM</option><option>8:00 PM</option><option>8:30 PM</option>
+                <option>9:00 PM</option><option>9:30 PM</option><option>10:00 PM</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="guests">Number of Guests</label>
+              <select id="guests" name="guests" required aria-required="true">
+                <option value="">Select guests</option>
+                <option>1 Guest</option><option>2 Guests</option><option>3 Guests</option>
+                <option>4 Guests</option><option>5 Guests</option><option>6+ Guests</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="occasion">Special Occasion</label>
+              <select id="occasion" name="occasion">
+                <option value="">None</option>
+                <option>Anniversary</option><option>Birthday</option><option>Business Dinner</option>
+                <option>Proposal</option><option>Other</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group full">
+            <label for="requests">Special Requests</label>
+            <textarea id="requests" name="requests" rows="3" placeholder="Dietary requirements, allergies, or special arrangements..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-gold btn-full">Confirm Reservation <i class="fas fa-arrow-right"></i></button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer" aria-label="Footer">
+    <div class="footer-top">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="nav-logo"><span class="logo-icon"><i class="fas fa-crown"></i></span><span class="logo-text">AURUM</span></a>
+          <p>Where culinary artistry meets unparalleled luxury. Every visit is a journey through flavour, crafted with passion and perfection.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="TripAdvisor"><i class="fab fa-tripadvisor"></i></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Navigate</h4>
+          <ul><li><a href="#home">Home</a></li><li><a href="#menu">Menu</a></li><li><a href="#chefs">Our Chefs</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#reservation">Reserve</a></li></ul>
+        </div>
+        <div class="footer-links">
+          <h4>Dining</h4>
+          <ul><li><a href="#">Tasting Menu</a></li><li><a href="#">Wine Cellar</a></li><li><a href="#">Private Dining</a></li><li><a href="#">Events</a></li><li><a href="#">Gift Cards</a></li></ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Visit Us</h4>
+          <p><i class="fas fa-map-marker-alt"></i> 45 Golden Gate Ave<br />San Francisco, CA 94102</p>
+          <p><i class="fas fa-phone"></i> +1 (555) 920-4400</p>
+          <p><i class="fas fa-clock"></i> Tue–Sun: 6 PM – 11:30 PM</p>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 Aurum Fine Dining. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms</a></p>
+    </div>
+  </footer>
+
+  <!-- WHATSAPP FLOAT -->
+  <a href="https://wa.me/15559204400" class="whatsapp-btn" target="_blank" rel="noopener noreferrer" aria-label="Contact us on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+    <span class="whatsapp-tooltip">Reserve via WhatsApp</span>
+  </a>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close"><i class="fas fa-times"></i></button>
+    <img src="" alt="Gallery image" id="lightboxImg" />
+  </div>
+
+  <!-- SUCCESS TOAST -->
+  <div class="toast" id="toast" role="alert" aria-live="polite">
+    <i class="fas fa-check-circle"></i>
+    <span id="toastMsg">Reservation confirmed! We'll contact you shortly.</span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
